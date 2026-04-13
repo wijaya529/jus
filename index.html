@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Prasetyo Juice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🧃 Prasetyo Juice</h1>
+  <p>Fresh • Sehat • Murah</p>
+
+  <div class="menu">
+    <h2>Jus Mangga</h2>
+    <p>Rp10.000</p>
+    <button onclick="tambah(10000)">Beli</button>
+  </div>
+
+  <div class="menu">
+    <h2>Jus Alpukat</h2>
+    <p>Rp12.000</p>
+    <button onclick="tambah(12000)">Beli</button>
+  </div>
+
+  <h3>Total: Rp <span id="total">0</span></h3>
+
+  <script src="script.js"></script>
+</body>
+</html>  
+
+
+body {
+  background: #0f0f0f;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+}
+
+.menu {
+  border: 1px solid #00ffff;
+  margin: 20px;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+button {
+  background: cyan;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+
+let total = 0;
+
+function tambah(harga) {
+  total += harga;
+  document.getElementById("total").innerText = total;
+}
+
+/web-jus/
+  index.html
+  style.css
+  script.js
